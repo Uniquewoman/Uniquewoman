@@ -34,7 +34,7 @@ Software and AI Engineer. I build AI agents, RAG systems and full-stack products
 
 ## Tech Stack
 
-**AI:** LangGraph, LangChain, RAG, MCP, n8n
-**Frontend:** React, Next.js, Vite, Tailwind CSS
-**Backend:** Node.js, Express, Python, Supabase (PostgreSQL)
-**Infrastructure:** Cloudflare Workers, Cloudflare Tunnel
+- **AI:** LangGraph, LangChain, RAG, MCP, n8n
+- **Frontend:** React, Next.js, Vite, Tailwind CSS
+- **Backend:** Node.js, Express, Python, Supabase (PostgreSQL)
+- **Infrastructure:** Cloudflare Workers, Cloudflare Tunnel
